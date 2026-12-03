@@ -2,7 +2,7 @@
 
 使用 Python 将任意 URL 转换为供 LLM 和 RAG 使用的 Markdown、文本、HTML 或 JSON-LD。可绕过机器人拦截。无需浏览器，无依赖项。基于 [Bright Data Fetch API](https://docs.brightdata.com/products/scrapers/fetch-api/introduction?utm_source=github&utm_medium=referral&utm_content=fetch-api-scraper) 构建。新账户每月可获得 5,000 个免费额度。
 
-[![实时检查](https://github.com/bright-cn/fetch-api-scraper/actions/workflows/live.yml/badge.svg)](https://github.com/bright-cn/fetch-api-scraper/actions/workflows/live.yml) [![上次验证](https://img.shields.io/badge/last%20verified-9%20Nov%202026-brightgreen)](https://github.com/bright-cn/fetch-api-scraper/actions/workflows/live.yml) <!-- verified: rewritten by the daily run -->
+[![实时检查](https://github.com/bright-cn/fetch-api-scraper/actions/workflows/live.yml/badge.svg)](https://github.com/bright-cn/fetch-api-scraper/actions/workflows/live.yml) [![上次验证](https://img.shields.io/badge/last%20verified-30%20Nov%202026-brightgreen)](https://github.com/bright-cn/fetch-api-scraper/actions/workflows/live.yml) <!-- verified: rewritten by the weekly run -->
 
 [快速入门](#如何使用-python-将-url-转换为-markdown) · [任意网站](#抓取任何网站包括会拦截机器人的网站) · [CLI](#批量-url-转-markdown-cli) · [格式](#将网站转换为供-llm-使用的-markdown文本html-和-json-ld) · [数据](#fetch-api-数据字段json) · [错误](#fetch-api-抓取工具错误) · [MCP 和 Claude Code](#fetch-api-mcp-服务器和-claude-code-技能) · [免费额度](#fetch-api-免费吗) · [文档](https://docs.brightdata.com/products/scrapers/fetch-api/introduction?utm_source=github&utm_medium=referral&utm_content=fetch-api-scraper) · [支持](#支持)
 
@@ -265,7 +265,7 @@ page_title  markdown  final_url  html2text  page_html  ld_json  country
 代码不会硬编码字段列表。API 返回的所有内容都会写入每条记录和命令生成的文件中。
 
 <!-- fields:start -->
-此表每天根据已发布的数据结构 [scrapers-full.json](https://docs.brightdata.com/scrapers-full.json) 重新生成，因此不会过时。每条记录包含适用于该记录的字段，以及 `timestamp` 和 `input`；示例文件的第一个页面包含 9 个键。
+每周根据已发布的架构 [scrapers-full.json](https://docs.brightdata.com/scrapers-full.json) 重新生成，因此内容不会过时。每条记录都包含适用于它的字段，以及 `timestamp` 和 `input`；示例文件的第一页包含 9 个键。
 
 <details>
 <summary>全部 8 个页面字段，<code>gd_m6gjtfmeh43we6cqc</code></summary>
@@ -311,7 +311,7 @@ page_title  markdown  final_url  html2text  page_html  ld_json  country
   ...
 ```
 
-包含一个页面及其所有字段的完整文件位于 [examples/sample_output.json](examples/sample_output.json)。
+包含所有字段的单页完整文件位于 [examples/sample_output.json](https://github.com/bright-cn/fetch-api-scraper/blob/main/examples/sample_output.json)。
 
 </details>
 
@@ -361,11 +361,11 @@ npx -p @brightdata/cli bdata pipelines run gd_m6gjtfmeh43we6cqc collect_by_url "
 
 ## 支持
 
-此代码库中的错误：[创建 issue](https://github.com/bright-cn/fetch-api-scraper/issues)，[CONTRIBUTING.md](CONTRIBUTING.md) 说明了需要提供的信息。任何与 API、你的账户或额度相关的问题，请联系 [Bright Data 支持团队](https://brightdata.zendesk.com/hc/en-us/requests/new)。
+如需报告此仓库中的错误，请[提交问题](https://github.com/bright-cn/fetch-api-scraper/issues)；[CONTRIBUTING.md](https://github.com/bright-cn/fetch-api-scraper/blob/main/CONTRIBUTING.md) 说明了需要提供哪些信息。有关 API、你的账户或额度的任何问题，请联系 [Bright Data 支持团队](https://brightdata.zendesk.com/hc/en-us/requests/new)。
 
 ## 许可证
 
-[Apache 2.0](LICENSE)。
+[Apache 2.0](https://github.com/bright-cn/fetch-api-scraper/blob/main/LICENSE)。
 
 ## Node.js URL 转 Markdown
 

@@ -28,8 +28,8 @@
 
 - `pytest` 可离线运行且不需要令牌。`ruff check .` 必须通过。
 - CI 会在空白机器上执行 README 自身的命令，并通过准确的 H2 文本查找各章节。如果重命名标题，也要在 ci.yml 中同步修改。
-- 每周工作流会针对真实 API 执行 README 中的每个围栏代码块，每日工作流则运行规模更小的实时检查。每个代码片段都必须完整且可单独粘贴运行，其展示的输出必须真实。
-- README 中的字段表位于 `<!-- fields:start -->` 与 `<!-- fields:end -->` 之间，每天由 `.github/scripts/field_tables.py` 根据 https://docs.brightdata.com/scrapers-full.json 重新生成。不要手动编辑。
-- README 顶部的“上次验证”徽章行会由每日运行自动重写。不要手动编辑。
+- 每周工作流都会针对真实 API 执行 README 中的每个围栏代码块，同一次运行还会执行规模较小的实时检查。每个代码片段都必须完整、可单独粘贴运行，并且其中展示的输出必须是真实结果。
+- README 中的字段表位于 `<!-- fields:start -->` 和 `<!-- fields:end -->` 之间，由 `.github/scripts/field_tables.py` 每周根据 https://docs.brightdata.com/scrapers-full.json 重新生成。请勿手动编辑。
+- README 顶部的“最近验证”徽章行会由每周运行自动重写。请勿手动编辑。
 - 标题是为搜索而编写的，例如“Python URL 转 Markdown”“如何将 URL 转换为 Markdown……”。添加章节时，请保持此模式。
 - 保持精简。除状态轮询外，不要添加重试、去重、调度、数据库、异步示例或并发功能。
